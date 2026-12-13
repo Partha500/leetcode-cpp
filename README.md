@@ -23,6 +23,8 @@ leetcode-cpp/
 ├── Miscellaneous/
 │   ├── 1D_to_2D_array.cpp
 │   ├── 26_removing_duplicate_froma_sorted_array.cpp
+│   ├── 33_search_rotaed_array.cpp
+│   ├── 141_Linked_list_cycle.cpp
 │   ├── 167_twosum_2_input arraysorted.cpp
 │   ├── 645_set_mismatch.cpp
 │   └── diagonal_matrix.cpp
@@ -43,10 +45,12 @@ leetcode-cpp/
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | `2-ARRAY-2` | 🟡 Medium | [3Sum.cpp](2-ARRAY-2/3Sum.cpp) | $\mathcal{O}(N^2)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | `Miscellaneous` | 🟢 Easy | [26_removing_duplicate_froma_sorted_array.cpp](Miscellaneous/26_removing_duplicate_froma_sorted_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | `Miscellaneous` | 🟡 Medium | [33_search_rotaed_array.cpp](Miscellaneous/33_search_rotaed_array.cpp) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | `ARRAY-4` | 🟡 Medium | [spiral_matrix.cpp](ARRAY-4/spiral_matrix.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | `ARRAY -1` | 🟢 Easy | [stockbuy_sell.cpp](ARRAY%20-1/stockbuy_sell.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | `STRING` | 🟢 Easy | [125_valid_palindrome.cpp](STRING/125_valid_palindrome.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | `ARRAY -1` | 🟢 Easy | [single_number.cpp](ARRAY%20-1/single_number.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | `Miscellaneous` | 🟢 Easy | [141_Linked_list_cycle.cpp](Miscellaneous/141_Linked_list_cycle.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | `STRING` | 🟡 Medium | [151_Revese_string.cpp](STRING/151_Revese_string.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | `Miscellaneous` | 🟡 Medium | [167_twosum_2_input arraysorted.cpp](Miscellaneous/167_twosum_2_input%20arraysorted.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | `ARRAY -1` | 🟢 Easy | [majority_element.cpp](ARRAY%20-1/majority_element.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
