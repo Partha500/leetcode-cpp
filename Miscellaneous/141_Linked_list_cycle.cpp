@@ -13,7 +13,7 @@ public:
          ListNode *slow = head, *fast =head ;
          while( fast != nullptr && fast -> next != nullptr ){
             slow = slow->next;
-            fast = fast->nexSt->next ;
+            fast = fast->next->next ;
             if(slow == fast ){
                 return true ;
             }
