@@ -6,7 +6,7 @@
 
 ## 📁 Repository Architecture
 
-The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-4`, `Miscellaneous`, `STRING`):
+The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `Miscellaneous`, `STRING`):
 
 ```
 leetcode-cpp/
@@ -18,6 +18,8 @@ leetcode-cpp/
 │   └── stockbuy_sell.cpp
 ├── 2-ARRAY-2/
 │   └── 3Sum.cpp
+├── ARRAY-3/
+│   └── 73_set_Matrix_0.cpp
 ├── ARRAY-4/
 │   └── spiral_matrix.cpp
 ├── Miscellaneous/
@@ -47,6 +49,7 @@ leetcode-cpp/
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | `Miscellaneous` | 🟢 Easy | [26_removing_duplicate_froma_sorted_array.cpp](Miscellaneous/26_removing_duplicate_froma_sorted_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | `Miscellaneous` | 🟡 Medium | [33_search_rotaed_array.cpp](Miscellaneous/33_search_rotaed_array.cpp) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | `ARRAY-4` | 🟡 Medium | [spiral_matrix.cpp](ARRAY-4/spiral_matrix.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
+| 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | `ARRAY-3` | 🟡 Medium | [73_set_Matrix_0.cpp](ARRAY-3/73_set_Matrix_0.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | `ARRAY -1` | 🟢 Easy | [stockbuy_sell.cpp](ARRAY%20-1/stockbuy_sell.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | `STRING` | 🟢 Easy | [125_valid_palindrome.cpp](STRING/125_valid_palindrome.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | `ARRAY -1` | 🟢 Easy | [single_number.cpp](ARRAY%20-1/single_number.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
@@ -77,7 +80,7 @@ g++ -std=c++17 -O2 "2-ARRAY-2/3Sum.cpp" -o solution
 
 ## 📝 Notes & Conventions
 - Maintained alongside the **Apna College Sigma** DSA program sheet.
-- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-4`, `Miscellaneous`) tracks topic-wise problem sets.
+- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `Miscellaneous`, `STRING`) tracks topic-wise problem sets.
 
 ---
 
