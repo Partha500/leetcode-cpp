@@ -19,6 +19,7 @@ leetcode-cpp/
 ├── 2-ARRAY-2/
 │   └── 3Sum.cpp
 ├── ARRAY-3/
+│   ├── 31_next_permutation.cpp
 │   └── 73_set_Matrix_0.cpp
 ├── ARRAY-4/
 │   └── spiral_matrix.cpp
@@ -47,6 +48,7 @@ leetcode-cpp/
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | `2-ARRAY-2` | 🟡 Medium | [3Sum.cpp](2-ARRAY-2/3Sum.cpp) | $\mathcal{O}(N^2)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | `Miscellaneous` | 🟢 Easy | [26_removing_duplicate_froma_sorted_array.cpp](Miscellaneous/26_removing_duplicate_froma_sorted_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
+| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | `ARRAY-3` | 🟡 Medium | [31_next_permutation.cpp](ARRAY-3/31_next_permutation.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | `Miscellaneous` | 🟡 Medium | [33_search_rotaed_array.cpp](Miscellaneous/33_search_rotaed_array.cpp) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | `ARRAY-4` | 🟡 Medium | [spiral_matrix.cpp](ARRAY-4/spiral_matrix.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | `ARRAY-3` | 🟡 Medium | [73_set_Matrix_0.cpp](ARRAY-3/73_set_Matrix_0.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
