@@ -12,7 +12,6 @@ The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARR
 leetcode-cpp/
 ├── ARRAY -1/
 │   ├── majority_element.cpp
-│   ├── majority_element_revision.cpp
 │   ├── majority_element2.cpp
 │   ├── Repeat_missinn_no.cpp
 │   ├── single_number.cpp
@@ -62,7 +61,7 @@ leetcode-cpp/
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | `Miscellaneous` | 🟢 Easy | [141_Linked_list_cycle.cpp](Miscellaneous/141_Linked_list_cycle.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | `STRING` | 🟡 Medium | [151_Revese_string.cpp](STRING/151_Revese_string.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | `Miscellaneous` | 🟡 Medium | [167_twosum_2_input arraysorted.cpp](Miscellaneous/167_twosum_2_input%20arraysorted.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
-| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | `ARRAY -1` | 🟢 Easy | [majority_element.cpp](ARRAY%20-1/majority_element.cpp), [majority_element_revision.cpp](ARRAY%20-1/majority_element_revision.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ / $\mathcal{O}(1)$ | ✅ Completed |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | `ARRAY -1` | 🟢 Easy | [majority_element.cpp](ARRAY%20-1/majority_element.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | `ARRAY -1` | 🟡 Medium | [majority_element2.cpp](ARRAY%20-1/majority_element2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | `ARRAY-3` | 🟡 Medium | [238_prod_array.cpp](ARRAY-3/238_prod_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | `STRING` | 🟢 Easy | [242_valid_anagram1.cpp](STRING/242_valid_anagram1.cpp), [242_valid_anagram2.cpp](STRING/242_valid_anagram2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
