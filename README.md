@@ -19,6 +19,7 @@ leetcode-cpp/
 ├── 2-ARRAY-2/
 │   └── 3Sum.cpp
 ├── ARRAY-3/
+│   ├── 3_longest_substring_without_repeat_.cpp
 │   ├── 31_next_permutation.cpp
 │   ├── 56_Merge internvals.cpp
 │   ├── 73_set_Matrix_0.cpp
@@ -48,6 +49,7 @@ leetcode-cpp/
 
 | # | Problem Title | Sheet Module | Difficulty | Solution | Time Complexity | Space Complexity | Status |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | `ARRAY-3` | 🟡 Medium | [3_longest_substring_without_repeat_.cpp](ARRAY-3/3_longest_substring_without_repeat_.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | `2-ARRAY-2` | 🟡 Medium | [3Sum.cpp](2-ARRAY-2/3Sum.cpp) | $\mathcal{O}(N^2)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | `Miscellaneous` | 🟢 Easy | [26_removing_duplicate_froma_sorted_array.cpp](Miscellaneous/26_removing_duplicate_froma_sorted_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | `ARRAY-3` | 🟡 Medium | [31_next_permutation.cpp](ARRAY-3/31_next_permutation.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
