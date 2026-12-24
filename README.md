@@ -25,6 +25,7 @@ leetcode-cpp/
 │   ├── 73_set_Matrix_0.cpp
 │   └── 238_prod_array.cpp
 ├── ARRAY-4/
+│   ├── 560_subarray_sum_equals_k.cpp
 │   └── spiral_matrix.cpp
 ├── Miscellaneous/
 │   ├── 1D_to_2D_array.cpp
@@ -67,6 +68,7 @@ leetcode-cpp/
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | `ARRAY -1` | 🟡 Medium | [majority_element2.cpp](ARRAY%20-1/majority_element2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | `ARRAY-3` | 🟡 Medium | [238_prod_array.cpp](ARRAY-3/238_prod_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | `STRING` | 🟢 Easy | [242_valid_anagram1.cpp](STRING/242_valid_anagram1.cpp), [242_valid_anagram2.cpp](STRING/242_valid_anagram2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | `ARRAY-4` | 🟡 Medium | [560_subarray_sum_equals_k.cpp](ARRAY-4/560_subarray_sum_equals_k.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | `Miscellaneous` | 🟢 Easy | [645_set_mismatch.cpp](Miscellaneous/645_set_mismatch.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | `Miscellaneous` | 🟢 Easy | [diagonal_matrix.cpp](Miscellaneous/diagonal_matrix.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 2022 | [Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | `Miscellaneous` | 🟢 Easy | [1D_to_2D_array.cpp](Miscellaneous/1D_to_2D_array.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
