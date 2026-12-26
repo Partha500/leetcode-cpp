@@ -34,6 +34,7 @@ leetcode-cpp/
 │   ├── 118_pascals_triangle.cpp
 │   ├── 141_Linked_list_cycle.cpp
 │   ├── 167_twosum_2_input arraysorted.cpp
+│   ├── 268_missing_number.cpp
 │   ├── 645_set_mismatch.cpp
 │   └── diagonal_matrix.cpp
 ├── STRING/
@@ -70,6 +71,7 @@ leetcode-cpp/
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | `ARRAY -1` | 🟡 Medium | [majority_element2.cpp](ARRAY%20-1/majority_element2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | `ARRAY-3` | 🟡 Medium | [238_prod_array.cpp](ARRAY-3/238_prod_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | `STRING` | 🟢 Easy | [242_valid_anagram1.cpp](STRING/242_valid_anagram1.cpp), [242_valid_anagram2.cpp](STRING/242_valid_anagram2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | `Miscellaneous` | 🟢 Easy | [268_missing_number.cpp](Miscellaneous/268_missing_number.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | `ARRAY-4` | 🟡 Medium | [560_subarray_sum_equals_k.cpp](ARRAY-4/560_subarray_sum_equals_k.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | `Miscellaneous` | 🟢 Easy | [645_set_mismatch.cpp](Miscellaneous/645_set_mismatch.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | `Miscellaneous` | 🟢 Easy | [diagonal_matrix.cpp](Miscellaneous/diagonal_matrix.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
