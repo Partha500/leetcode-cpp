@@ -6,7 +6,7 @@
 
 ## 📁 Repository Architecture
 
-The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `10_Recursion_backtarcking`, `Miscellaneous`, `STRING`):
+The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `Miscellaneous`, `STRING`):
 
 ```
 leetcode-cpp/
@@ -31,6 +31,8 @@ leetcode-cpp/
 ├── 8_Binary_search/
 │   ├── 540_search_ele_in_sorted_array.cpp
 │   └── 852_Peak_idx_in_mountain_array.cpp
+├── 9_Rcursion_Backtarcking/
+│   └── 39_combinational_sum_1.cpp
 ├── 10_Recursion_backtarcking/
 │   ├── 912_sort_array.cpp
 │   └── 2596_knight_tour.cpp
@@ -66,6 +68,7 @@ leetcode-cpp/
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | `Miscellaneous` | 🟢 Easy | [26_removing_duplicate_froma_sorted_array.cpp](Miscellaneous/26_removing_duplicate_froma_sorted_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | `ARRAY-3` | 🟡 Medium | [31_next_permutation.cpp](ARRAY-3/31_next_permutation.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | `Miscellaneous` | 🟡 Medium | [33_search_rotaed_array.cpp](Miscellaneous/33_search_rotaed_array.cpp) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ | ✅ Completed |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | `9_Rcursion_Backtarcking` | 🟡 Medium | [39_combinational_sum_1.cpp](9_Rcursion_Backtarcking/39_combinational_sum_1.cpp) | $\mathcal{O}(N^{T/M + 1})$ | $\mathcal{O}(T/M)$ | ✅ Completed |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | `ARRAY-4` | 🟡 Medium | [spiral_matrix.cpp](ARRAY-4/spiral_matrix.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | `ARRAY-3` | 🟡 Medium | [56_Merge internvals.cpp](ARRAY-3/56_Merge%20internvals.cpp) | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | `ARRAY-3` | 🟡 Medium | [73_set_Matrix_0.cpp](ARRAY-3/73_set_Matrix_0.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
@@ -110,7 +113,7 @@ g++ -std=c++17 -O2 "2-ARRAY-2/3Sum.cpp" -o solution
 
 ## 📝 Notes & Conventions
 - Maintained alongside the **Apna College Sigma** DSA program sheet.
-- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `10_Recursion_backtarcking`, `Miscellaneous`, `STRING`) tracks topic-wise problem sets.
+- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `Miscellaneous`, `STRING`) tracks topic-wise problem sets.
 
 ---
 
