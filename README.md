@@ -32,7 +32,8 @@ leetcode-cpp/
 │   ├── 540_search_ele_in_sorted_array.cpp
 │   └── 852_Peak_idx_in_mountain_array.cpp
 ├── 9_Rcursion_Backtarcking/
-│   └── 39_combinational_sum_1.cpp
+│   ├── 39_combinational_sum_1.cpp
+│   └── 51_NQueens.cpp
 ├── 10_Recursion_backtarcking/
 │   ├── 912_sort_array.cpp
 │   └── 2596_knight_tour.cpp
@@ -69,6 +70,7 @@ leetcode-cpp/
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | `ARRAY-3` | 🟡 Medium | [31_next_permutation.cpp](ARRAY-3/31_next_permutation.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | `Miscellaneous` | 🟡 Medium | [33_search_rotaed_array.cpp](Miscellaneous/33_search_rotaed_array.cpp) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | `9_Rcursion_Backtarcking` | 🟡 Medium | [39_combinational_sum_1.cpp](9_Rcursion_Backtarcking/39_combinational_sum_1.cpp) | $\mathcal{O}(N^{T/M + 1})$ | $\mathcal{O}(T/M)$ | ✅ Completed |
+| 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | `9_Rcursion_Backtarcking` | 🔴 Hard | [51_NQueens.cpp](9_Rcursion_Backtarcking/51_NQueens.cpp) | $\mathcal{O}(N!)$ | $\mathcal{O}(N^2)$ | ✅ Completed |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | `ARRAY-4` | 🟡 Medium | [spiral_matrix.cpp](ARRAY-4/spiral_matrix.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | `ARRAY-3` | 🟡 Medium | [56_Merge internvals.cpp](ARRAY-3/56_Merge%20internvals.cpp) | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | `ARRAY-3` | 🟡 Medium | [73_set_Matrix_0.cpp](ARRAY-3/73_set_Matrix_0.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
