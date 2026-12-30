@@ -6,7 +6,7 @@
 
 ## 📁 Repository Architecture
 
-The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `Miscellaneous`, `STRING`):
+The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `11_linked_list`, `Miscellaneous`, `STRING`):
 
 ```
 leetcode-cpp/
@@ -37,6 +37,8 @@ leetcode-cpp/
 ├── 10_Recursion_backtarcking/
 │   ├── 912_sort_array.cpp
 │   └── 2596_knight_tour.cpp
+├── 11_linked_list/
+│   └── 876_mid_linked_list.cpp
 ├── Miscellaneous/
 │   ├── 1D_to_2D_array.cpp
 │   ├── 26_removing_duplicate_froma_sorted_array.cpp
@@ -93,6 +95,7 @@ leetcode-cpp/
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | `ARRAY-4` | 🟡 Medium | [560_subarray_sums_equals_k.cpp](ARRAY-4/560_subarray_sums_equals_k.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | `Miscellaneous` | 🟢 Easy | [645_set_mismatch.cpp](Miscellaneous/645_set_mismatch.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | `8_Binary_search` | 🟡 Medium | [852_Peak_idx_in_mountain_array.cpp](8_Binary_search/852_Peak_idx_in_mountain_array.cpp) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ | ✅ Completed |
+| 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | `11_linked_list` | 🟢 Easy | [876_mid_linked_list.cpp](11_linked_list/876_mid_linked_list.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | `10_Recursion_backtarcking` | 🟡 Medium | [912_sort_array.cpp](10_Recursion_backtarcking/912_sort_array.cpp) | $\mathcal{O}(N \log N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | `Miscellaneous` | 🟢 Easy | [diagonal_matrix.cpp](Miscellaneous/diagonal_matrix.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 2022 | [Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | `Miscellaneous` | 🟢 Easy | [1D_to_2D_array.cpp](Miscellaneous/1D_to_2D_array.cpp) | $\mathcal{O}(M \times N)$ | $\mathcal{O}(1)$ | ✅ Completed |
@@ -115,7 +118,7 @@ g++ -std=c++17 -O2 "2-ARRAY-2/3Sum.cpp" -o solution
 
 ## 📝 Notes & Conventions
 - Maintained alongside the **Apna College Sigma** DSA program sheet.
-- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `Miscellaneous`, `STRING`) tracks topic-wise problem sets.
+- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `11_linked_list`, `Miscellaneous`, `STRING`) tracks topic-wise problem sets.
 
 ---
 
