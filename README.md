@@ -38,6 +38,7 @@ leetcode-cpp/
 │   ├── 912_sort_array.cpp
 │   └── 2596_knight_tour.cpp
 ├── 11_linked_list/
+│   ├── 206_reverse_linked_List.cpp
 │   └── 876_mid_linked_list.cpp
 ├── Miscellaneous/
 │   ├── 1D_to_2D_array.cpp
@@ -86,6 +87,7 @@ leetcode-cpp/
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | `STRING` | 🟡 Medium | [151_Revese_string.cpp](STRING/151_Revese_string.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | `Miscellaneous` | 🟡 Medium | [167_twosum_2_input arraysorted.cpp](Miscellaneous/167_twosum_2_input%20arraysorted.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | `ARRAY -1` | 🟢 Easy | [majority_element.cpp](ARRAY%20-1/majority_element.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | `11_linked_list` | 🟢 Easy | [206_reverse_linked_List.cpp](11_linked_list/206_reverse_linked_List.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | `ARRAY -1` | 🟡 Medium | [majority_element2.cpp](ARRAY%20-1/majority_element2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | `ARRAY-3` | 🟡 Medium | [238_prod_array.cpp](ARRAY-3/238_prod_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | `ARRAY-4` | 🟡 Medium | [240_search_2d_matrix.cpp](ARRAY-4/240_search_2d_matrix.cpp) | $\mathcal{O}(M + N)$ | $\mathcal{O}(1)$ | ✅ Completed |
