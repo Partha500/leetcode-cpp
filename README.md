@@ -6,7 +6,7 @@
 
 ## 📁 Repository Architecture
 
-The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `11_linked_list`, `Miscellaneous`, `STRING`):
+The repository is structured following the DSA Sheet modules (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `11_linked_list`, `12-LINKED_LIST`, `Miscellaneous`, `STRING`):
 
 ```
 leetcode-cpp/
@@ -40,6 +40,8 @@ leetcode-cpp/
 ├── 11_linked_list/
 │   ├── 206_reverse_linked_List.cpp
 │   └── 876_mid_linked_list.cpp
+├── 12-LINKED_LIST/
+│   └── 234_Palinedrome.cpp
 ├── Miscellaneous/
 │   ├── 1D_to_2D_array.cpp
 │   ├── 26_removing_duplicate_froma_sorted_array.cpp
@@ -89,6 +91,7 @@ leetcode-cpp/
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | `ARRAY -1` | 🟢 Easy | [majority_element.cpp](ARRAY%20-1/majority_element.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | `11_linked_list` | 🟢 Easy | [206_reverse_linked_List.cpp](11_linked_list/206_reverse_linked_List.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | `ARRAY -1` | 🟡 Medium | [majority_element2.cpp](ARRAY%20-1/majority_element2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ | ✅ Completed |
+| 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | `12-LINKED_LIST` | 🟢 Easy | [234_Palinedrome.cpp](12-LINKED_LIST/234_Palinedrome.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | `ARRAY-3` | 🟡 Medium | [238_prod_array.cpp](ARRAY-3/238_prod_array.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | `ARRAY-4` | 🟡 Medium | [240_search_2d_matrix.cpp](ARRAY-4/240_search_2d_matrix.cpp) | $\mathcal{O}(M + N)$ | $\mathcal{O}(1)$ | ✅ Completed |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | `STRING` | 🟢 Easy | [242_valid_anagram1.cpp](STRING/242_valid_anagram1.cpp), [242_valid_anagram2.cpp](STRING/242_valid_anagram2.cpp) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ | ✅ Completed |
@@ -120,7 +123,7 @@ g++ -std=c++17 -O2 "2-ARRAY-2/3Sum.cpp" -o solution
 
 ## 📝 Notes & Conventions
 - Maintained alongside the **Apna College Sigma** DSA program sheet.
-- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `11_linked_list`, `Miscellaneous`, `STRING`) tracks topic-wise problem sets.
+- Each module folder (`ARRAY -1`, `2-ARRAY-2`, `ARRAY-3`, `ARRAY-4`, `8_Binary_search`, `9_Rcursion_Backtarcking`, `10_Recursion_backtarcking`, `11_linked_list`, `12-LINKED_LIST`, `Miscellaneous`, `STRING`) tracks topic-wise problem sets.
 
 ---
 
